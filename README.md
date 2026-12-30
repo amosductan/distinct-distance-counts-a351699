@@ -2,6 +2,8 @@
 
 Amos Ductan, 2026-12-28. Code and logs: MIT (`LICENSE`). Text: CC BY 4.0. OEIS data: CC BY-SA 4.0. Details: `LICENSE-TEXT.md`.
 
+Archived copy (Zenodo): https://doi.org/10.5281/zenodo.25778341
+
 The programs here were written by AI systems (Anthropic's Claude, and OpenAI Codex for the independent check) working at my direction.
 OpenAI's ChatGPT suggested the problem. I chose to pursue it and decide what to claim.
 
@@ -53,8 +55,13 @@ The 15 x 12 grid has just one arrangement of its 12 points (`check_15x12.py` che
 
 ## Earlier work
 A351699 is by Rainer Rosenthal and Hugo Pfoertner, and Pfoertner's table there has rows 1 to 13. Cariboni's tables for the related A351700 and [A351701](https://oeis.org/A351701) reach row 16, so he may already have these counts.
-I found no earlier public copy of rows 14 to 16 in the OEIS, or in web, GitHub or Zenodo searches on 28 December 2026. If you know of one,
-please open an issue and I'll credit it.
+
+**The three counts for k = 1 were already available.** Points on an n x 1 grid with all distances different are a Golomb ruler of length n - 1, and
+[A325677](https://oeis.org/A325677), by Gus Wiseman (2019), counts those: 28, 42 and 76 rulers with 5 marks at lengths 13, 14 and 15. Counting mirror images once halves
+them to 14, 21 and 38.
+
+For the other 42 counts I found no earlier public source in the OEIS, or in web, Google Scholar, arXiv, GitHub or Zenodo searches on 28 and 29 December 2026.
+If you know of one, please open an issue and I'll credit it.
 
 ## Reproduce
 Linux, gcc and Python 3.11. `count n k M` counts arrangements of M points on n x k.
